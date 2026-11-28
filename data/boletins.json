@@ -1,5 +1,38 @@
 [
   {
+    "numero": 122,
+    "data": "2026-11-28",
+    "dataExtenso": "28 de novembro de 2026",
+    "arquivo": "2026-11-28.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Centro de Convivência da Pessoa Idosa celebra 29 anos e forma turma da Oficina de Inclusão Digital",
+        "link": "https://www.informecidade.com.br/noticia/33217/centro-de-convivencia-da-pessoa-idosa-celebra-29-anos-e-forma-turma-da-oficina-de-inclusao-digital",
+        "imagem": "",
+        "fonte": "Informe Cidade",
+        "dominio": "informecidade.com.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-11-28T15:49:07.000Z",
+        "dataTxt": "28/11/2026 · 12:49"
+      },
+      {
+        "titulo": "Projeto 60+ forma participantes e amplia inclusão digital de idosos em Nova Andradina",
+        "link": "https://novanews.com.br/noticias/projeto-60-forma-participantes-e-amplia-inclusao-digital-de-idosos-em-nova-andradina",
+        "imagem": "",
+        "fonte": "Nova News",
+        "dominio": "novanews.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-11-28T05:50:00.000Z",
+        "dataTxt": "28/11/2026 · 02:50"
+      }
+    ]
+  },
+  {
     "numero": 121,
     "data": "2026-11-27",
     "dataExtenso": "27 de novembro de 2026",
