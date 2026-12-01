@@ -1,5 +1,62 @@
 [
   {
+    "numero": 123,
+    "data": "2026-11-30",
+    "dataExtenso": "30 de novembro de 2026",
+    "arquivo": "2026-11-30.html",
+    "total": 5,
+    "destaques": [
+      {
+        "titulo": "Programa do Ministério das Comunicações leva inclusão digital a comunidades quilombolas",
+        "link": "https://correiodosmunicipios-al.com.br/geral/2026/11/30/206396-programa-do-ministerio-das-comunicacoes-leva-inclusao-digital-a-comunidades-quilombolas",
+        "imagem": "https://img.dhost.cloud/9GJy2XIV8Ao_HWsoeGEnGlJbRMk=/825x545/smart/https://cdn.correiodosmunicipios-al.com.br/uploads/imagens/unnamed-2026-11-30t125200548.jpg",
+        "fonte": "Correio dos Municípios",
+        "dominio": "correiodosmunicipios-al.com.br",
+        "resumo": "O Ministério das Comunicações (MCom) doou 60 computadores a 13 instituições que atuam junto a comunidades quilombolas de Goiás e do Distrito Federal, b...",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-11-30T16:01:50.000Z",
+        "dataTxt": "30/11/2026 · 13:01"
+      },
+      {
+        "titulo": "Digital Learning Week Brasil 2026 coloca IA e educação digital no centro das discussões",
+        "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/novembro/digital-learning-week-brasil-2026-coloca-ia-e-educacao-digital-no-centro-das-discussoes",
+        "imagem": "",
+        "fonte": "GOV.BR",
+        "dominio": "gov.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-11-30T22:11:00.000Z",
+        "dataTxt": "30/11/2026 · 19:11"
+      },
+      {
+        "titulo": "Projeto relatado por Roberta Acioly amplia inclusão digital de pessoas idosas e vai à sanção",
+        "link": "https://republicanos10.org.br/noticia/roberta-acioly-projeto-inclusao-digital-pessoas-idosas-sancao",
+        "imagem": "",
+        "fonte": "Republicanos 10",
+        "dominio": "republicanos10.org.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-11-30T13:17:15.000Z",
+        "dataTxt": "30/11/2026 · 10:17"
+      },
+      {
+        "titulo": "Governo do Piauí formará 25 mil agentes comunitários digitais para ampliar inclusão e letramento digital no estado",
+        "link": "https://rbtv.com.br/noticia/36926/governo-do-piaui-formara-25-mil-agentes-comunitarios-digitais-para-ampliar-inclusao-e-letramento-digital-no-estado",
+        "imagem": "https://str1.lnmimg.net/img/2026/11/29/3120a6496825d4323457a49b34febba6.webp",
+        "fonte": "REDE BRASIL DE TELEVISÃO",
+        "dominio": "rbtv.com.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-11-29T12:13:12.000Z",
+        "dataTxt": "29/11/2026 · 09:13"
+      }
+    ]
+  },
+  {
     "numero": 122,
     "data": "2026-11-28",
     "dataExtenso": "28 de novembro de 2026",
