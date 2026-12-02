@@ -1,5 +1,62 @@
 [
   {
+    "numero": 124,
+    "data": "2026-12-02",
+    "dataExtenso": "2 de dezembro de 2026",
+    "arquivo": "2026-12-02.html",
+    "total": 6,
+    "destaques": [
+      {
+        "titulo": "Programa de Inclusão Digital forma mais de 700 moradores de BH em cursos que vão de informática básica à inteligência artificial",
+        "link": "https://prefeitura.pbh.gov.br/noticias/programa-de-inclusao-digital-forma-mais-de-700-moradores-de-bh-em-cursos-que-vao-de",
+        "imagem": "https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/comunicacao/inclusao-digital.jpg",
+        "fonte": "Prefeitura de Belo Horizonte",
+        "dominio": "prefeitura.pbh.gov.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-01T15:52:21.000Z",
+        "dataTxt": "01/12/2026 · 12:52"
+      },
+      {
+        "titulo": "Prefeitura de Volta Redonda certifica 567 alunos nas oficinas de Inclusão Digital",
+        "link": "https://www.voltaredonda.rj.gov.br/comunicacao/noticias/15-smac/13011-prefeitura-de-volta-redonda-certifica-567-alunos-nas-oficinas-de-inclus%C3%A3o-digital/",
+        "imagem": "",
+        "fonte": "Prefeitura de Volta Redonda",
+        "dominio": "voltaredonda.rj.gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-01T13:53:00.000Z",
+        "dataTxt": "01/12/2026 · 10:53"
+      },
+      {
+        "titulo": "MEC e Unesco lançam curso Educação Digital Verde para docentes — Ministério da Educação",
+        "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-e-unesco-lancam-curso-educacao-digital-verde-para-docentes",
+        "imagem": "",
+        "fonte": "GOV.BR",
+        "dominio": "gov.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-01T21:22:00.000Z",
+        "dataTxt": "01/12/2026 · 18:22"
+      },
+      {
+        "titulo": "IMD forma 175 idosos em cursos de inclusão digital do ProEIDI",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTE1veUtVNWFja0IxbjBHS1JCVnp4b2lXenNhUWpRV2VINW40Z2RYMlBUOHlqaFk3c1hBYWlGVmtQU0M3TFlqR1hENUJEdGZqcllRWFh3c1VNMkJDZ0pVcWYzM1g5QmVlTTZ3ZzZrOEFrMDh2N3BjQlVlMnpSSkV3Q2JHd0hkS09DdWpYbTdkaC1GQjAtcGhWdE5CQThVbzB5V2xSdW0xU3Q4UQ?oc=5",
+        "imagem": "",
+        "fonte": "Portal da UFRN",
+        "dominio": "ufrn.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-01T19:48:08.000Z",
+        "dataTxt": "01/12/2026 · 16:48"
+      }
+    ]
+  },
+  {
     "numero": 123,
     "data": "2026-11-30",
     "dataExtenso": "30 de novembro de 2026",
