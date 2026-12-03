@@ -1,5 +1,57 @@
 [
   {
+    "titulo": "Associação dos amigos e pais de pessoas especiais lança projeto de letramento digital",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdFA5LUdlMHREbDJUU25ic1J4cVplSXhoMHpiZVIwclV6V2JkZDJMRVpKT09TTG9odDR0YWhQOUpOYTdvcE5rYXFFaFZLamhkVDFsLWhVdS16eWlLMHNsYjE3QnZWQkJxRjNoN2tjY09OYkwzOUs0SnZ3RjBwMThsMzNnc3ZWdVplZEZ3YUVvaHU5Qkx2dWdib1prVXFlMEN2aFp1RjdzdkJJSTZLWllvMXFQazV5X0VEV3dCX1VmdHFWNy0xOE81YmF3UnVHRnJqRHpCcU15R19Icmp2MEdKeXNlYw?oc=5",
+    "imagem": "",
+    "fonte": "TNH1",
+    "dominio": "tnh1.com.br",
+    "resumo": "",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-02T23:13:36.000Z",
+    "edicao": 125,
+    "arquivo": "2026-12-03.html"
+  },
+  {
+    "titulo": "MEC lança Acampamídia, curso de educação digital e midiática cocriado com estudantes dos anos finais",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVHZPNTdfb2R2M0NNNXBveHFDUzJ5NVFKcWxBanhGTzJpc05INTdldG54Wmg0VGktbDZaRV9fSGl3MHpxejB1NWpONHdjakUwdk95OU1vVTRVcW5mMUQ0UzNXR2dUNmxBOWlXRGdSbmJoUTNFa3pacW1aM2RoLXNmRTdtdTZFZFp6SEh3OWhEZU1yTFZCVGs2X1FwRk53U0p6WHNsQ0xxVVBTdks3dVJhYXJDX3hrSDBqT0tDRzNRVEhBWlBuMTgwQzJYVUZyOGpmYnhYTGdWeGNUNkZ3aDV5ZUN2Y1V0dUxhYUxuNlhaVGV4QQ?oc=5",
+    "imagem": "",
+    "fonte": "Governo Federal",
+    "dominio": "gov.br",
+    "resumo": "",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-02T19:11:19.000Z",
+    "edicao": 125,
+    "arquivo": "2026-12-03.html"
+  },
+  {
+    "titulo": "O paradoxo da Starlink na Amazônia: entre inclusão digital e atividades ilícitas",
+    "link": "https://www.defesaemfoco.com.br/paradoxo-starlink-amazonia-inclusao-digital-atividades-ilicitas/",
+    "imagem": "https://www.defesaemfoco.com.br/wp-content/uploads/2026/12/20261202072507-defesaemfoco.jpg",
+    "fonte": "Defesa em Foco",
+    "dominio": "defesaemfoco.com.br",
+    "resumo": "Ensaio de Marcus Vinícius Gonçalves da Silva discute conectividade, segurança e governança tecnológica na região.",
+    "categoria": "Acesso e Conectividade",
+    "cor": "verde",
+    "data": "2026-12-02T16:00:39.000Z",
+    "edicao": 125,
+    "arquivo": "2026-12-03.html"
+  },
+  {
+    "titulo": "Projeto Foz Conecta 60+ forma 41 alunos em curso de inclusão digital",
+    "link": "https://www.foz.pr.gov.br/projeto-foz-conecta-60-forma-41-alunos-em-curso-de-inclusao-digital/",
+    "imagem": "",
+    "fonte": "Prefeitura Municipal de Foz do Iguaçu",
+    "dominio": "foz.pr.gov.br",
+    "resumo": "",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-02T15:12:48.000Z",
+    "edicao": 125,
+    "arquivo": "2026-12-03.html"
+  },
+  {
     "titulo": "MEC e Unesco lançam curso Educação Digital Verde para docentes — Ministério da Educação",
     "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-e-unesco-lancam-curso-educacao-digital-verde-para-docentes",
     "imagem": "",
@@ -1896,57 +1948,5 @@
     "data": "2026-10-31",
     "edicao": 100,
     "arquivo": "2026-10-31.html"
-  },
-  {
-    "titulo": "São José abre vagas para nova turma de inclusão digital na Serraria",
-    "link": "https://realnews.com.br/sao-jose-abre-vagas-para-nova-turma-de-inclusao-digital-na-serraria/",
-    "imagem": "https://realnews.com.br/wp-content/uploads/2026/06/realnews-default-MHM0iN.jpg",
-    "fonte": "Real News",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Panorama",
-    "cor": "neutro",
-    "data": "2026-10-31",
-    "edicao": 100,
-    "arquivo": "2026-10-31.html"
-  },
-  {
-    "titulo": "Exclusão digital ganha nova fase com IA e letramento é desafio, aponta 3ª edição do Índice Reglab",
-    "link": "https://esginside.com.br/2026/10/30/exclusao-digital-ganha-nova-fase-com-ia-e-letramento-e-desafio-aponta-3a-edicao-do-indice-reglab/",
-    "imagem": "",
-    "fonte": "ESG Inside",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Educação Digital",
-    "cor": "ciano",
-    "data": "2026-10-31",
-    "edicao": 100,
-    "arquivo": "2026-10-31.html"
-  },
-  {
-    "titulo": "Prefeitura inaugura Telecentro na próxima quinta-feira",
-    "link": "https://www.carapicuiba.sp.gov.br/portal/noticias/0/3/6167/prefeitura-inaugura-telecentro-na-proxima-quinta-feira",
-    "imagem": "https://www.carapicuiba.sp.gov.br/fotos/",
-    "fonte": "Prefeitura de Carapicuíba/SP",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Políticas Públicas",
-    "cor": "amarelo",
-    "data": "2026-10-31",
-    "edicao": 100,
-    "arquivo": "2026-10-31.html"
-  },
-  {
-    "titulo": "Comissão aprova política nacional de inclusão e letramento digital para pessoas idosas",
-    "link": "https://www.camara.leg.br/noticias/1314934-comissao-aprova-politica-nacional-de-inclusao-e-letramento-digital-para-pessoas-idosas",
-    "imagem": "https://www.camara.leg.br/tema/assets/images/imagens-compartilhamento/imagem-padrao.jpg",
-    "fonte": "Portal da Câmara dos Deputados",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Políticas Públicas",
-    "cor": "amarelo",
-    "data": "2026-10-30",
-    "edicao": 99,
-    "arquivo": "2026-10-30.html"
   }
 ]

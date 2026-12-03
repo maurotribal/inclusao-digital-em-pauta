@@ -1,5 +1,62 @@
 [
   {
+    "numero": 125,
+    "data": "2026-12-03",
+    "dataExtenso": "3 de dezembro de 2026",
+    "arquivo": "2026-12-03.html",
+    "total": 4,
+    "destaques": [
+      {
+        "titulo": "O paradoxo da Starlink na Amazônia: entre inclusão digital e atividades ilícitas",
+        "link": "https://www.defesaemfoco.com.br/paradoxo-starlink-amazonia-inclusao-digital-atividades-ilicitas/",
+        "imagem": "https://www.defesaemfoco.com.br/wp-content/uploads/2026/12/20261202072507-defesaemfoco.jpg",
+        "fonte": "Defesa em Foco",
+        "dominio": "defesaemfoco.com.br",
+        "resumo": "Ensaio de Marcus Vinícius Gonçalves da Silva discute conectividade, segurança e governança tecnológica na região.",
+        "categoria": "Acesso e Conectividade",
+        "cor": "verde",
+        "dataPub": "2026-12-02T16:00:39.000Z",
+        "dataTxt": "02/12/2026 · 13:00"
+      },
+      {
+        "titulo": "Projeto Foz Conecta 60+ forma 41 alunos em curso de inclusão digital",
+        "link": "https://www.foz.pr.gov.br/projeto-foz-conecta-60-forma-41-alunos-em-curso-de-inclusao-digital/",
+        "imagem": "",
+        "fonte": "Prefeitura Municipal de Foz do Iguaçu",
+        "dominio": "foz.pr.gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-02T15:12:48.000Z",
+        "dataTxt": "02/12/2026 · 12:12"
+      },
+      {
+        "titulo": "MEC lança Acampamídia, curso de educação digital e midiática cocriado com estudantes dos anos finais",
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVHZPNTdfb2R2M0NNNXBveHFDUzJ5NVFKcWxBanhGTzJpc05INTdldG54Wmg0VGktbDZaRV9fSGl3MHpxejB1NWpONHdjakUwdk95OU1vVTRVcW5mMUQ0UzNXR2dUNmxBOWlXRGdSbmJoUTNFa3pacW1aM2RoLXNmRTdtdTZFZFp6SEh3OWhEZU1yTFZCVGs2X1FwRk53U0p6WHNsQ0xxVVBTdks3dVJhYXJDX3hrSDBqT0tDRzNRVEhBWlBuMTgwQzJYVUZyOGpmYnhYTGdWeGNUNkZ3aDV5ZUN2Y1V0dUxhYUxuNlhaVGV4QQ?oc=5",
+        "imagem": "",
+        "fonte": "Governo Federal",
+        "dominio": "gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-02T19:11:19.000Z",
+        "dataTxt": "02/12/2026 · 16:11"
+      },
+      {
+        "titulo": "Associação dos amigos e pais de pessoas especiais lança projeto de letramento digital",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdFA5LUdlMHREbDJUU25ic1J4cVplSXhoMHpiZVIwclV6V2JkZDJMRVpKT09TTG9odDR0YWhQOUpOYTdvcE5rYXFFaFZLamhkVDFsLWhVdS16eWlLMHNsYjE3QnZWQkJxRjNoN2tjY09OYkwzOUs0SnZ3RjBwMThsMzNnc3ZWdVplZEZ3YUVvaHU5Qkx2dWdib1prVXFlMEN2aFp1RjdzdkJJSTZLWllvMXFQazV5X0VEV3dCX1VmdHFWNy0xOE81YmF3UnVHRnJqRHpCcU15R19Icmp2MEdKeXNlYw?oc=5",
+        "imagem": "",
+        "fonte": "TNH1",
+        "dominio": "tnh1.com.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-02T23:13:36.000Z",
+        "dataTxt": "02/12/2026 · 20:13"
+      }
+    ]
+  },
+  {
     "numero": 124,
     "data": "2026-12-02",
     "dataExtenso": "2 de dezembro de 2026",
