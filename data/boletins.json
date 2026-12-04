@@ -1,5 +1,62 @@
 [
   {
+    "numero": 126,
+    "data": "2026-12-04",
+    "dataExtenso": "4 de dezembro de 2026",
+    "arquivo": "2026-12-04.html",
+    "total": 8,
+    "destaques": [
+      {
+        "titulo": "Inclusão digital em Goiás leva projeto da EFG Luiz Rassi à premiação nacional",
+        "link": "https://agencia.go.gov.br/inclusao-digital-em-goias-leva-projeto-da-efg-luiz-rassi-a-premiacao-nacional/",
+        "imagem": "https://agencia.go.gov.br/wp-content/uploads/2026/12/Projeto-de-inclusao-digital-da-EFG-Luiz-Rassi-e-premiado-pelo-Programa-Embaixadores-da-Cidadania_Secti-2.jpeg",
+        "fonte": "Agência Goiás de Notícias",
+        "dominio": "agencia.go.gov.br",
+        "resumo": "Inclusão digital em Goiás: projeto da EFG Luiz Rassi alcança mais de 350 jovens e está entre os dez premiados em programa de cidadania",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-04T14:35:11.000Z",
+        "dataTxt": "04/12/2026 · 11:35"
+      },
+      {
+        "titulo": "Programa de inclusão digital chega a 142 municípios de Minas Gerais",
+        "link": "https://www.agenciaminas.mg.gov.br/noticia/programa-de-inclusao-digital-chega-a-142-municipios-de-minas-gerais-47434",
+        "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+        "fonte": "Agência Minas",
+        "dominio": "agenciaminas.mg.gov.br",
+        "resumo": "BELO HORIZONTE (13/02/08) - A Secretaria de Estado de Ciência, Tecnologia e Ensino Superior (Sectes), por meio da Subsecretaria de Inovação e Inclusão Digital, ...",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-04T09:48:04.000Z",
+        "dataTxt": "04/12/2026 · 06:48"
+      },
+      {
+        "titulo": "Referencial Curricular de Educação Digital do Ensino Médio será lançado em Rondônia no dia 16 de dezembro",
+        "link": "https://rondonia.ro.gov.br/referencial-curricular-de-educacao-digital-do-ensino-medio-sera-lancado-em-rondonia-no-dia-16-de-dezembro/",
+        "imagem": "https://rondonia.ro.gov.br/wp-content/uploads/2024/12/Programa-Pe-de-Meia-estudantes-alunos-aluno-seduc-sala-de-aula-estudos-livros-12.12.24-Fotos-Ananda-Carvalho-28.jpg",
+        "fonte": "ro.gov.br",
+        "dominio": "rondonia.ro.gov.br",
+        "resumo": "O documento estabelece diretrizes para orientar o ensino de Computação e Cultura Digital na rede estadual, alinhando o currículo às demandas da sociedade contemporânea e às competências previstas na…",
+        "categoria": "Acesso e Conectividade",
+        "cor": "verde",
+        "dataPub": "2026-12-03T17:27:01.000Z",
+        "dataTxt": "03/12/2026 · 14:27"
+      },
+      {
+        "titulo": "Idosos de Pindaré-Mirim produzem filme em oficina de inclusão digital",
+        "link": "https://g1.globo.com/ma/maranhao/videos-jmtv-2-edicao/video/idosos-de-pindare-mirim-produzem-filme-em-oficina-de-inclusao-digital-15306197.ghtml",
+        "imagem": "https://s02.video.glbimg.com/x720/15306197.jpg",
+        "fonte": "G1",
+        "dominio": "g1.globo.com",
+        "resumo": "Atividade ensinou o uso de celulares e estimulou a autonomia e a criatividade dos participantes.",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-03T22:53:17.000Z",
+        "dataTxt": "03/12/2026 · 19:53"
+      }
+    ]
+  },
+  {
     "numero": 125,
     "data": "2026-12-03",
     "dataExtenso": "3 de dezembro de 2026",
