@@ -1,5 +1,62 @@
 [
   {
+    "numero": 127,
+    "data": "2026-12-05",
+    "dataExtenso": "5 de dezembro de 2026",
+    "arquivo": "2026-12-05.html",
+    "total": 9,
+    "destaques": [
+      {
+        "titulo": "Minas possui maior Programa de Inclusão Digital do país",
+        "link": "https://www.agenciaminas.mg.gov.br/multimidia/audio/minas-possui-maior-programa-de-inclusao-digital-do-pais-55879",
+        "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+        "fonte": "Agência Minas",
+        "dominio": "agenciaminas.mg.gov.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-05T03:12:17.000Z",
+        "dataTxt": "05/12/2026 · 00:12"
+      },
+      {
+        "titulo": "Minas participa de cooperação técnica em inclusão digital",
+        "link": "https://www.agenciaminas.mg.gov.br/noticia/minas-participa-de-cooperacao-tecnica-em-inclusao-digital-45367",
+        "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+        "fonte": "Agência Minas",
+        "dominio": "agenciaminas.mg.gov.br",
+        "resumo": "BELO HORIZONTE (16/08/07) - Depois de conhecerem de perto as atividades do “Cidadão.Net”, programa de inclusão digital do Governo de Minas, representantes do Mi...",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-04T12:52:21.000Z",
+        "dataTxt": "04/12/2026 · 09:52"
+      },
+      {
+        "titulo": "Iniciativa promove cidadania e inclusão digital a pessoas acima de 60 anos",
+        "link": "https://www.douradosnews.com.br/noticias/politica/2026/12/05/iniciativa-promove-cidadania-e-inclusao-digital-a-pessoas-acima-de-60-anos.html",
+        "imagem": "https://cdn1.douradosnews.com.br/Folder/2026/12/f617c2c4-0932-42b5-952a-cec96d88a673/conversions/idoso-large.webp",
+        "fonte": "Dourados News",
+        "dominio": "douradosnews.com.br",
+        "resumo": "Aprender, superar desafios e acompanhar as transformações tecnológicas não tem idade. Com esse propósito, a Funtrab (Fundação do Trabalho de Mato Grosso do Sul), em parceria com o Sesi (Serviço…",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-05T13:53:00.000Z",
+        "dataTxt": "05/12/2026 · 10:53"
+      },
+      {
+        "titulo": "Festival Funetec e SNCT-JP reúnem projetos de robótica, saúde, esporte e inclusão digital",
+        "link": "https://turismoemfoco.com.br/v1/2026/12/05/festival-funetec-e-snct-jp-reunem-projetos-de-robotica-saude-esporte-e-inclusao-digital/",
+        "imagem": "",
+        "fonte": "Turismo em foco",
+        "dominio": "turismoemfoco.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-05T13:35:15.000Z",
+        "dataTxt": "05/12/2026 · 10:35"
+      }
+    ]
+  },
+  {
     "numero": 126,
     "data": "2026-12-04",
     "dataExtenso": "4 de dezembro de 2026",
