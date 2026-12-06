@@ -1,5 +1,50 @@
 [
   {
+    "numero": 128,
+    "data": "2026-12-06",
+    "dataExtenso": "6 de dezembro de 2026",
+    "arquivo": "2026-12-06.html",
+    "total": 3,
+    "destaques": [
+      {
+        "titulo": "MIDR encerra imersão na Amazônia e lança projeto de inclusão digital e infraestrutura para ribeirinhos",
+        "link": "https://www.gov.br/mdr/pt-br/noticias/rotas-pelo-brasil-encerra-primeira-edicao-no-amapa",
+        "imagem": "https://www.gov.br/mdr/pt-br/noticias/rotas-pelo-brasil-encerra-primeira-edicao-no-amapa/whatsapp-image-2026-12-05-at-16-19-58.jpeg/@@images/06353bf8-5121-4189-8c49-29a5482491f0.jpeg",
+        "fonte": "GOV.BR",
+        "dominio": "gov.br",
+        "resumo": "Durante três dias, evento aproximou empresas e instituições de produtores locais do Amapá",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-05T20:36:00.000Z",
+        "dataTxt": "05/12/2026 · 17:36"
+      },
+      {
+        "titulo": "Projeto de inclusão digital para idosos encerra 2026 com 342 atendimentos",
+        "link": "https://www.capitalnews.com.br/cotidiano/ciencia-e-tecnologia/projeto-de-inclusao-digital-para-idosos-encerra-2026-com-342-atendimentos/451201",
+        "imagem": "",
+        "fonte": "Capital News",
+        "dominio": "capitalnews.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-06T14:00:00.000Z",
+        "dataTxt": "06/12/2026 · 11:00"
+      },
+      {
+        "titulo": "Inclusão digital de alunos \"60+\" soma 342 atendimentos em ônibus adaptado",
+        "link": "https://www.campograndenews.com.br/cidades/capital/inclusao-digital-de-alunos-60-soma-342-atendimentos-em-onibus-adaptado",
+        "imagem": "",
+        "fonte": "Campo Grande News",
+        "dominio": "campograndenews.com.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-05T19:55:00.000Z",
+        "dataTxt": "05/12/2026 · 16:55"
+      }
+    ]
+  },
+  {
     "numero": 127,
     "data": "2026-12-05",
     "dataExtenso": "5 de dezembro de 2026",
