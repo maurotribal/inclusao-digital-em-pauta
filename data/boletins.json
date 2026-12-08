@@ -1,5 +1,62 @@
 [
   {
+    "numero": 129,
+    "data": "2026-12-07",
+    "dataExtenso": "7 de dezembro de 2026",
+    "arquivo": "2026-12-07.html",
+    "total": 5,
+    "destaques": [
+      {
+        "titulo": "Maranhão é o 4º estado em novas aldeias indígenas, mas sofre com exclusão digital",
+        "link": "https://g1.globo.com/google/amp/ma/maranhao/videos-jmtv-1-edicao/video/maranhao-e-o-4o-estado-em-novas-aldeias-indigenas-mas-sofre-com-exclusao-digital-15314100.ghtml",
+        "imagem": "https://s01.video.glbimg.com/x720/15314100.jpg",
+        "fonte": "G1",
+        "dominio": "g1.globo.com",
+        "resumo": "Dados foram divulgados hoje pelo IBGE; Rozany Dourado traz os detalhes do levantamento.",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-07T15:40:53.000Z",
+        "dataTxt": "07/12/2026 · 12:40"
+      },
+      {
+        "titulo": "Letramento digital também é política de serviço público",
+        "link": "https://jornal.usp.br/artigos/letramento-digital-tambem-e-politica-de-servico-publico/",
+        "imagem": "https://jornal.usp.br/wp-content/uploads/2026/12/20261207_sushilagrande.jpg",
+        "fonte": "Jornal da USP",
+        "dominio": "jornal.usp.br",
+        "resumo": "Por Sushila Vieira Claro, técnica para assuntos administrativos da Escola de Comunicações e Artes da USP",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-07T20:52:13.000Z",
+        "dataTxt": "07/12/2026 · 17:52"
+      },
+      {
+        "titulo": "A Inclusão Digital como um Direito e uma Necessidade",
+        "link": "https://www.jornaltribuna.com.br/2026/12/a-inclusao-digital-como-um-direito-e-uma-necessidade",
+        "imagem": "",
+        "fonte": "jornaltribuna.com.br",
+        "dominio": "jornaltribuna.com.br",
+        "resumo": "A tecnologia tornou-se uma das principais forças impulsionadoras da transformação das sociedades contemporâneas. Atualmente, a internet, as redes sociais, a int",
+        "categoria": "Acesso e Conectividade",
+        "cor": "verde",
+        "dataPub": "2026-12-07T18:46:17.000Z",
+        "dataTxt": "07/12/2026 · 15:46"
+      },
+      {
+        "titulo": "Rio Branco formaliza adesão ao Conecta CRAS para ampliar inclusão digital na assistência social",
+        "link": "https://oriobranco.net/rio-branco-formaliza-adesao-ao-conecta-cras-para-ampliar-inclusao-digital-na-assistencia-social/",
+        "imagem": "https://oriobranco.net/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-09.52.37-e1796655516646-1536x864-2.jpeg",
+        "fonte": "o rio branco",
+        "dominio": "oriobranco.net",
+        "resumo": "Informação, Atualização e Respeito ao Leitor",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-07T16:14:30.000Z",
+        "dataTxt": "07/12/2026 · 13:14"
+      }
+    ]
+  },
+  {
     "numero": 128,
     "data": "2026-12-06",
     "dataExtenso": "6 de dezembro de 2026",
