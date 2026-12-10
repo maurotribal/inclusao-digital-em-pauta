@@ -1,5 +1,62 @@
 [
   {
+    "numero": 130,
+    "data": "2026-12-09",
+    "dataExtenso": "9 de dezembro de 2026",
+    "arquivo": "2026-12-09.html",
+    "total": 10,
+    "destaques": [
+      {
+        "titulo": "Arapiraca fortalece inclusão digital com capacitação de agentes comunitários",
+        "link": "https://web.arapiraca.al.gov.br/2026/12/arapiraca-fortalece-inclusao-digital-com-capacitacao-de-agentes-comunitarios/",
+        "imagem": "https://web.arapiraca.al.gov.br/wp-content/uploads/2026/12/WhatsAppImage20261209at14.39.521.jpeg",
+        "fonte": "Home - Prefeitura de Arapiraca",
+        "dominio": "web.arapiraca.al.gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-09T14:55:44.000Z",
+        "dataTxt": "09/12/2026 · 11:55"
+      },
+      {
+        "titulo": "Cidadão Tech 60+ conclui ciclo de 24 aulas com inclusão digital em Senador Canedo",
+        "link": "https://senadorcanedo.go.gov.br/cidadao-tech-60-conclui-ciclo-de-24-aulas-com-inclusao-digital-em-senador-canedo/",
+        "imagem": "https://senadorcanedo.go.gov.br/wp-content/uploads/2026/12/semap-cid-tech-scaled.jpeg",
+        "fonte": "Prefeitura Municipal de Senador Canedo",
+        "dominio": "senadorcanedo.go.gov.br",
+        "resumo": "Após três meses de aprendizado, participantes celebram a conclusão das aulas e passam por uma etapa de reforço dos conteúdos",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-08T18:17:00.000Z",
+        "dataTxt": "08/12/2026 · 15:17"
+      },
+      {
+        "titulo": "Diferença de renda supera a geracional no letramento digital, aponta pesquisa",
+        "link": "https://veja.abril.com.br/economia/diferenca-de-renda-supera-a-geracional-no-letramento-digital-aponta-pesquisa/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2019/01/idoso-celular-gettyimages-583734508.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+        "fonte": "VEJA",
+        "dominio": "veja.abril.com.br",
+        "resumo": "Pesquisa encomendada pela 99 mostra que 83% dos entrevistados da classe A se consideram avançados digitalmente, ante 53% nas classes D e E",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-09T18:40:51.000Z",
+        "dataTxt": "09/12/2026 · 15:40"
+      },
+      {
+        "titulo": "Inclusão digital deve mobilizar R$ 35 bi e abrir mercado para provedores em 2027",
+        "link": "https://ipnews.com.br/inclusao-digital-deve-mobilizar-r-35-bi-e-abrir-mercado-para-provedores-em-2027/",
+        "imagem": "https://ipnews.com.br/wp-content/uploads/2026/12/Hermano-Tercius-Secretario-de-Telecomunicacoes-do-MCom-1392x800-1.webp",
+        "fonte": "Portal IPNews",
+        "dominio": "ipnews.com.br",
+        "resumo": "Plano do Ministério das Comunicações prevê investimentos em infraestrutura, subsídios para compra de celulares e contratação de serviços de internet. Leilões de frequências serão a principal fonte de…",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-09T16:30:15.000Z",
+        "dataTxt": "09/12/2026 · 13:30"
+      }
+    ]
+  },
+  {
     "numero": 129,
     "data": "2026-12-07",
     "dataExtenso": "7 de dezembro de 2026",
