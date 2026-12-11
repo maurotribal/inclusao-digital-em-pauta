@@ -1,5 +1,44 @@
 [
   {
+    "titulo": "São José do Cerrito participa de formatura de projeto de inclusão digital com recursos do FIA de Santa Catarina",
+    "link": "https://www.sas.sc.gov.br/index.php/noticias/2899-sao-jose-do-cerrito-participa-de-formatura-de-projeto-de-inclusao-digital-com-recursos-do-fia-de-santa-catarina",
+    "imagem": "",
+    "fonte": "Secretaria da Assistência Social, Mulher e Família",
+    "dominio": "sas.sc.gov.br",
+    "resumo": "",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-10T21:17:40.000Z",
+    "edicao": 131,
+    "arquivo": "2026-12-11.html"
+  },
+  {
+    "titulo": "Curso de inclusão digital garante autonomia para idosos em Paranavaí",
+    "link": "https://g1.globo.com/google/amp/pr/oeste-sudoeste/videos-meio-dia-parana-cascavel/video/curso-de-inclusao-digital-garante-autonomia-para-idosos-em-paranavai-15324281.ghtml",
+    "imagem": "https://s02.video.glbimg.com/x720/15324281.jpg",
+    "fonte": "G1",
+    "dominio": "g1.globo.com",
+    "resumo": "Na Associação Negritude de Promoção da Igualdade Racial, aulas práticas mostram desde as configurações básicas do telefone até a navegação segura na internet. A iniciativa busca dar independência aos…",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-10T17:13:20.000Z",
+    "edicao": 131,
+    "arquivo": "2026-12-11.html"
+  },
+  {
+    "titulo": "São José abre inscrições para curso gratuito de inclusão digital voltado a pessoas 60+",
+    "link": "https://www.santacatarinaempauta.com.br/2026/12/10/sao-jose-abre-inscricoes-para-curso-gratuito-de-inclusao-digital-voltado-a-pessoas-60/",
+    "imagem": "https://www.santacatarinaempauta.com.br/wp-content/uploads/2026/12/Foto-SJ-60.jpg",
+    "fonte": "Santa Catarina em Pauta",
+    "dominio": "santacatarinaempauta.com.br",
+    "resumo": "São José abre, na terça-feira (15), as inscrições para novas turmas do Projeto Inclusão Digital, voltado a pessoas com 60 anos ou mais. A formação ensina a utilizar smartphones, aplicativos e…",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-10T14:30:00.000Z",
+    "edicao": 131,
+    "arquivo": "2026-12-11.html"
+  },
+  {
     "titulo": "Diferença de renda supera a geracional no letramento digital, aponta pesquisa",
     "link": "https://veja.abril.com.br/economia/diferenca-de-renda-supera-a-geracional-no-letramento-digital-aponta-pesquisa/",
     "imagem": "https://veja.abril.com.br/wp-content/uploads/2019/01/idoso-celular-gettyimages-583734508.jpg.jpg?quality=70&strip=info&resize=1200,630&crop=1",
@@ -1909,44 +1948,5 @@
     "data": "2026-11-09",
     "edicao": 106,
     "arquivo": "2026-11-09.html"
-  },
-  {
-    "titulo": "Brasil precisa avançar em inclusão digital para ser competitivo em IA, dizem CEOs de Vivo e Totvs",
-    "link": "https://neofeed.com.br/neoconference2026/brasil-precisa-avancar-em-inclusao-digital-para-ser-competitivo-em-ia-dizem-ceos-de-vivo-e-totvs/",
-    "imagem": "https://neofeed.com.br/wp-content/uploads/2026/11/christian-gebara-vivo-neoconference-2026.jpg",
-    "fonte": "NeoFeed",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Panorama",
-    "cor": "neutro",
-    "data": "2026-11-09",
-    "edicao": 106,
-    "arquivo": "2026-11-09.html"
-  },
-  {
-    "titulo": "Projeto de Ribeirão Preto, SP, oferece curso gratuito de inclusão digital para idosos",
-    "link": "https://g1.globo.com/sp/ribeirao-preto-franca/videos-bom-dia-cidade/video/projeto-de-ribeirao-preto-sp-oferece-curso-gratuito-de-inclusao-digital-para-idosos-15164569.ghtml",
-    "imagem": "https://s02.video.glbimg.com/x720/15164569.jpg",
-    "fonte": "G1",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Educação Digital",
-    "cor": "ciano",
-    "data": "2026-11-06",
-    "edicao": 105,
-    "arquivo": "2026-11-06.html"
-  },
-  {
-    "titulo": "A escola de tecnologia sobre rodas está chegando a Monteiro: Projeto Caminhos Digitais leva inclusão digital para todos",
-    "link": "https://agorapb.com.br/",
-    "imagem": "https://agorapb.com.br/wp-content/uploads/2026/02/chuva-2-768x508.jpg",
-    "fonte": "agorapb.com.br",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Educação Digital",
-    "cor": "ciano",
-    "data": "2026-11-06",
-    "edicao": 105,
-    "arquivo": "2026-11-06.html"
   }
 ]
