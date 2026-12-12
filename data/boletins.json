@@ -1,5 +1,62 @@
 [
   {
+    "numero": 132,
+    "data": "2026-12-12",
+    "dataExtenso": "12 de dezembro de 2026",
+    "arquivo": "2026-12-12.html",
+    "total": 5,
+    "destaques": [
+      {
+        "titulo": "Receita Federal representada pela DRF/Maceió participa de iniciativa de inclusão digital e qualificação profissional em Arapiraca (AL)",
+        "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-representada-pela-drf-maceio-participa-de-iniciativa-de-inclusao-digital-e-qualificacao-profissional-em-arapiraca-al",
+        "imagem": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-representada-pela-drf-maceio-participa-de-iniciativa-de-inclusao-digital-e-qualificacao-profissional-em-arapiraca-al/cidadania-fiscal-site-nova.jpg/@@images/3af3c03f-741c-4b88-83dd-fbf7d0f2337c.jpeg",
+        "fonte": "Governo Federal",
+        "dominio": "gov.br",
+        "resumo": "Evento marcou a entrega de certificados e de smartphones destinados pela Receita Federal a projetos voltados ao desenvolvimento social e digital das comunidades.",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-11T17:13:44.000Z",
+        "dataTxt": "11/12/2026 · 14:13"
+      },
+      {
+        "titulo": "Formação em letramento digital promove autonomia em ferramentas tecnológicas",
+        "link": "https://www.ce.gov.br/egp/2026/12/11/formacao-em-letramento-digital-promove-autonomia-em-ferramentas-tecnologicas/",
+        "imagem": "",
+        "fonte": "Governo do Estado do Ceará",
+        "dominio": "ce.gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-11T17:32:11.000Z",
+        "dataTxt": "11/12/2026 · 14:32"
+      },
+      {
+        "titulo": "Parceria assinada durante Conselhão prevê ampliar a educação digital no país — Ministério da Educação",
+        "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/parceria-assinada-durante-conselhao-preve-ampliar-a-educacao-digital-no-pais",
+        "imagem": "",
+        "fonte": "Governo Federal",
+        "dominio": "gov.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-11T21:52:39.000Z",
+        "dataTxt": "11/12/2026 · 18:52"
+      },
+      {
+        "titulo": "MEC ampliará letramento digital e financeiro em 26 mil escolas",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/mec-ampliara-letramento-digital-e-financeiro-em-26-mil-escolas/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/11193301/byfotos-01a11715-9eed-761f-87ff-f780a3ca67c0.jpg",
+        "fonte": "Jornal de Brasília",
+        "dominio": "jornaldebrasilia.com.br",
+        "resumo": "Protocolo com associação prevê treinamento sobre crimes virtuais e fraudes",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-11T22:33:05.000Z",
+        "dataTxt": "11/12/2026 · 19:33"
+      }
+    ]
+  },
+  {
     "numero": 131,
     "data": "2026-12-11",
     "dataExtenso": "11 de dezembro de 2026",
