@@ -1,5 +1,38 @@
 [
   {
+    "numero": 133,
+    "data": "2026-12-13",
+    "dataExtenso": "13 de dezembro de 2026",
+    "arquivo": "2026-12-13.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Parceria entre Prefeitura de Barreiras e Produtores Rurais garante inclusão digital na comunidade Rio de Pedras",
+        "link": "https://barreiras.ba.gov.br/parceria-entre-prefeitura-de-barreiras-e-produtores-rurais-garante-inclusao-digital-na-comunidade-rio-de-pedras/",
+        "imagem": "https://barreiras.ba.gov.br/wp-content/uploads/2026/12/capa-19-150x150.jpg",
+        "fonte": "Prefeitura de Barreiras – BA",
+        "dominio": "barreiras.ba.gov.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-11T22:05:41.000Z",
+        "dataTxt": "11/12/2026 · 19:05"
+      },
+      {
+        "titulo": "Curso de inclusão digital amplia autonomia de idosas em João Pessoa",
+        "link": "https://83agora.com.br/curso-de-inclusao-digital-amplia-autonomia-de-idosas-em-joao-pessoa/",
+        "imagem": "",
+        "fonte": "83 Agora",
+        "dominio": "83agora.com.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-13T01:52:22.000Z",
+        "dataTxt": "12/12/2026 · 22:52"
+      }
+    ]
+  },
+  {
     "numero": 132,
     "data": "2026-12-12",
     "dataExtenso": "12 de dezembro de 2026",
