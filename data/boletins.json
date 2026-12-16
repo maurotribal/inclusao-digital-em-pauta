@@ -1,5 +1,62 @@
 [
   {
+    "numero": 135,
+    "data": "2026-12-16",
+    "dataExtenso": "16 de dezembro de 2026",
+    "arquivo": "2026-12-16.html",
+    "total": 9,
+    "destaques": [
+      {
+        "titulo": "Lei prevê inclusão digital entre ações de proteção à saúde da pessoa idosa",
+        "link": "https://www.camara.leg.br/noticias/1329580-lei-preve-inclusao-digital-entre-acoes-de-protecao-a-saude-da-pessoa-idosa",
+        "imagem": "https://www.camara.leg.br/midias/image/2025/12/mg-8511-768x512.jpg",
+        "fonte": "Portal da Câmara dos Deputados",
+        "dominio": "camara.leg.br",
+        "resumo": "Norma facilita acesso a tecnologias de informação e comunicação e capacitação para pessoas idosas",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-15T18:48:00.000Z",
+        "dataTxt": "15/12/2026 · 15:48"
+      },
+      {
+        "titulo": "Nova Lei garante inclusão digital e foco na saúde mental de idosos no Brasil",
+        "link": "https://fatopaulista.com.br/lei-acesso-idosos-tecnologias-saude-mental/",
+        "imagem": "https://fatopaulista.com.br/wp-content/uploads/2026/12/nova-lei-garante-inclusao-digital-e-foco-na-saude-mental-1797367336063.jpg",
+        "fonte": "Fato Paulista",
+        "dominio": "fatopaulista.com.br",
+        "resumo": "Nova lei altera Estatuto da Pessoa Idosa para garantir acesso a tecnologias de saúde mental e inclusão digital no SUS.",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-15T20:42:18.000Z",
+        "dataTxt": "15/12/2026 · 17:42"
+      },
+      {
+        "titulo": "Unimed Bauru forma 161 jovens em programa de inclusão digital",
+        "link": "https://www.94fm.com.br/noticias/unimed-bauru-forma-161-jovens-em-programa-de-inclusao-digital/",
+        "imagem": "https://www.94fm.com.br/files/2026/12/Unimed.jpeg",
+        "fonte": "94fm.com.br",
+        "dominio": "94fm.com.br",
+        "resumo": "Texto: Guilherme Dias / Vivian Messias Data: 15/12/2026 Foto: Assessoria Unimed Bauru O Programa Félix, iniciativa de inclusão digital da Unimed Bauru, formou 161 crianças e adolescentes de 6 a 14…",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-15T20:08:30.000Z",
+        "dataTxt": "15/12/2026 · 17:08"
+      },
+      {
+        "titulo": "Distrito Federal supera Santa Catarina e SP e lidera inclusão digital",
+        "link": "https://www.estadao.com.br/em-alta/economia/distrito-federal-supera-santa-catarina-e-sp-e-lidera-inclusao-digital/",
+        "imagem": "https://www.estadao.com.br/resizer/v2/Q6UTTHU665B3ZANCEFVMKRVRCI.jpg?quality=80&auth=1e85d9ecda7bc8214b9202dfbb6780dfef5ff8137f82f9b4611360ac0437213e&width=1200&height=630&smart=true",
+        "fonte": "Estadão",
+        "dominio": "estadao.com.br",
+        "resumo": "No Indicador de Mobilidade e Acesso Digital (Imad), a capital federal garantiu o topo do pódio ao superar Santa Catarina (2º) e São Paulo (3º)",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-15T18:40:39.000Z",
+        "dataTxt": "15/12/2026 · 15:40"
+      }
+    ]
+  },
+  {
     "numero": 134,
     "data": "2026-12-15",
     "dataExtenso": "15 de dezembro de 2026",
