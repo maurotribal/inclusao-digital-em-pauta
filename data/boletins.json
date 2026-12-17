@@ -1,5 +1,62 @@
 [
   {
+    "numero": 136,
+    "data": "2026-12-17",
+    "dataExtenso": "17 de dezembro de 2026",
+    "arquivo": "2026-12-17.html",
+    "total": 5,
+    "destaques": [
+      {
+        "titulo": "MT formaliza repasse de R$ 360 mil para projeto de inclusão digital de idosas",
+        "link": "https://www.fatosdematogrosso.com.br/cidades/mt-formaliza-repasse-de-r-360-mil-para-projeto-de-inclusao-digital-de-idosas/20611",
+        "imagem": "https://cdn.fatosdematogrosso.com.br/storage/webdisco/2026/05/31/1200x900/fbc43654b26eec55a1c630734cbfd7ee.png",
+        "fonte": "Fatos de Mato Grosso",
+        "dominio": "fatosdematogrosso.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-16T20:36:00.000Z",
+        "dataTxt": "16/12/2026 · 17:36"
+      },
+      {
+        "titulo": "Inclusão Digital: Informação para todos",
+        "link": "https://www.aracaju.se.gov.br/noticias/30261/inclusao-digital-informacao-para-todos",
+        "imagem": "",
+        "fonte": "Prefeitura de Aracaju",
+        "dominio": "aracaju.se.gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-15T22:39:14.000Z",
+        "dataTxt": "15/12/2026 · 19:39"
+      },
+      {
+        "titulo": "Brasil conquista dois reconhecimentos em competição mundial de inclusão digital |",
+        "link": "https://www.bastidorpolitico.com.br/brasil-conquista-dois-reconhecimentos-em-competicao-mundial-de-inclusao-digital/",
+        "imagem": "https://www.bastidorpolitico.com.br/wp-content/uploads/2026/12/unnamed-6.jpg",
+        "fonte": "Bastidor Politico",
+        "dominio": "bastidorpolitico.com.br",
+        "resumo": "There is no ads to display, Please add some Com representantes de 43 países, premiação internacional de engenharia e tecnologia destaca projeto brasileiro que já levou internet a mais de 35 mil…",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-16T19:46:18.000Z",
+        "dataTxt": "16/12/2026 · 16:46"
+      },
+      {
+        "titulo": "MP3 transforma hip-hop, cultura e inclusão digital em oportunidades na periferia",
+        "link": "https://piauihoje.com/noticias/geral/mp3-transforma-hip-hop-cultura-e-inclusao-digital-em-oportunidades-na-periferia-474515.html",
+        "imagem": "https://piauihoje.com/social-image/post/474515?v=1797521696",
+        "fonte": "Portal Piauí Hoje",
+        "dominio": "piauihoje.com",
+        "resumo": "Movimento criado por Junior MP3 mantém projetos de inclusão digital, fortalecimento do hip-hop e cinema itinerante, com ações voltadas à juventude de comunidades de Teresina",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-17T11:00:00.000Z",
+        "dataTxt": "17/12/2026 · 08:00"
+      }
+    ]
+  },
+  {
     "numero": 135,
     "data": "2026-12-16",
     "dataExtenso": "16 de dezembro de 2026",
