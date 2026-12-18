@@ -1,5 +1,62 @@
 [
   {
+    "numero": 137,
+    "data": "2026-12-18",
+    "dataExtenso": "18 de dezembro de 2026",
+    "arquivo": "2026-12-18.html",
+    "total": 6,
+    "destaques": [
+      {
+        "titulo": "Com sanção recente de Lei Federal, inclusão digital de idosos já é promovida pela ELPA desde 2022",
+        "link": "https://www.pousoalegre.mg.leg.br/comunicacao/noticias/com-sancao-recente-de-lei-federal-inclusao-digital-de-idosos-ja-e-promovida-pela-elpa-desde-2022",
+        "imagem": "https://www.pousoalegre.mg.leg.br/comunicacao/noticias/com-sancao-recente-de-lei-federal-inclusao-digital-de-idosos-ja-e-promovida-pela-elpa-desde-2022/@@images/60d0b4ec-d92a-4fb5-8a7b-c7bcda769484.jpeg",
+        "fonte": "Câmara Municipal de Pouso Alegre",
+        "dominio": "pousoalegre.mg.leg.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-17T17:55:00.000Z",
+        "dataTxt": "17/12/2026 · 14:55"
+      },
+      {
+        "titulo": "Prefeitura de Macaíba fortalece inclusão digital na comunidade quilombola de Capoeiras",
+        "link": "https://macaiba.rn.gov.br/prefeitura-de-macaiba-fortalece-inclusao-digital-na-comunidade-quilombola-de-capoeiras/",
+        "imagem": "",
+        "fonte": "Prefeitura Municipal de Macaíba",
+        "dominio": "macaiba.rn.gov.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-17T20:09:26.000Z",
+        "dataTxt": "17/12/2026 · 17:09"
+      },
+      {
+        "titulo": "Alexandre Freire divulga relatório anual com foco em inovação regulatória e inclusão digital",
+        "link": "https://www.gov.br/anatel/pt-br/assuntos/noticias/alexandre-freire-divulga-relatorio-anual-com-foco-em-inovacao-regulatoria-e-inclusao-digital",
+        "imagem": "",
+        "fonte": "Governo Federal",
+        "dominio": "gov.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-18T12:11:00.000Z",
+        "dataTxt": "18/12/2026 · 09:11"
+      },
+      {
+        "titulo": "Aprender Conectado é premiado em competição mundial de inclusão digital",
+        "link": "https://teletime.com.br/18/12/2026/aprender-conectado-premiacao/",
+        "imagem": "https://teletime.com.br/wp-content/uploads/2026/10/AprenderConectado2.webp",
+        "fonte": "TELETIME News",
+        "dominio": "teletime.com.br",
+        "resumo": "O projeto de educação em escolas Aprender Conectado foi premiado durante o IEEE Connecting the Unconnected (CTU) Challenge 2026, que avaliou iniciativas de inclusão digital em todo o mundo…",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-18T15:10:21.000Z",
+        "dataTxt": "18/12/2026 · 12:10"
+      }
+    ]
+  },
+  {
     "numero": 136,
     "data": "2026-12-17",
     "dataExtenso": "17 de dezembro de 2026",
