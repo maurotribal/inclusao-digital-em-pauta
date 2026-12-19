@@ -1,5 +1,50 @@
 [
   {
+    "numero": 138,
+    "data": "2026-12-19",
+    "dataExtenso": "19 de dezembro de 2026",
+    "arquivo": "2026-12-19.html",
+    "total": 3,
+    "destaques": [
+      {
+        "titulo": "Programa de inclusão digital registra 4.867 formações em Mato Grosso DO Sul",
+        "link": "https://jornalmetropolitan.com.br/tecnologia-inclusao-digital-mato-grosso-do-sul/",
+        "imagem": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/programa-de-inclusao-digital-registra-4-867-formacoes-em-1797695647642.gif",
+        "fonte": "Jornal Metropolitan",
+        "dominio": "jornalmetropolitan.com.br",
+        "resumo": "O estado de Mato Grosso do Sul atingiu a marca de 4.867 formações em 10 cursos distintos por meio do",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-19T15:57:52.000Z",
+        "dataTxt": "19/12/2026 · 12:57"
+      },
+      {
+        "titulo": "Governo investe R$ 1 milhão em projeto de inclusão digital nas favelas",
+        "link": "https://www.portalmarcossantos.com.br/2026/12/19/governo-investe-r-1-milhao-em-projeto-de-inclusao-digital-nas-favelas/",
+        "imagem": "",
+        "fonte": "Portal do Marcos Santos",
+        "dominio": "portalmarcossantos.com.br",
+        "resumo": "",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-19T12:10:34.000Z",
+        "dataTxt": "19/12/2026 · 09:10"
+      },
+      {
+        "titulo": "GOIÁS: programa de inclusão digital soma 1.970 formações em cursos gratuitos de tecnologia",
+        "link": "https://brasil61.com/n/goias-programa-de-inclusao-digital-soma-1-970-formacoes-em-cursos-gratuitos-de-tecnologia-mcom260429",
+        "imagem": "https://cdn.brasil61.com/rcp7CLBfC7GaSq657vAyv65A?width=1200&height=630&format=webp&quality=85",
+        "fonte": "Brasil 61",
+        "dominio": "brasil61.com",
+        "resumo": "Iniciativa do Ministério das Comunicações oferece qualificação profissional, recupera computadores e amplia acesso da população ao mundo digital",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-19T13:00:00.000Z",
+        "dataTxt": "19/12/2026 · 10:00"
+      }
+    ]
+  },
+  {
     "numero": 137,
     "data": "2026-12-18",
     "dataExtenso": "18 de dezembro de 2026",
