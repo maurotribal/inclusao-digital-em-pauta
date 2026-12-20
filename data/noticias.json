@@ -1,5 +1,31 @@
 [
   {
+    "titulo": "Governo de Minas cria Observatório de Inclusão Digital",
+    "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-cria-observatorio-de-inclusao-digital-54999",
+    "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+    "fonte": "Agência Minas",
+    "dominio": "agenciaminas.mg.gov.br",
+    "resumo": "BELO HORIZONTE (05/11/09) - O Governo de Minas, por meio da Secretaria de Estado de Ciência, Tecnologia e Ensino Superior (Sectes), lança o Observatório de Incl...",
+    "categoria": "Políticas Públicas",
+    "cor": "amarelo",
+    "data": "2026-12-20T02:40:54.000Z",
+    "edicao": 139,
+    "arquivo": "2026-12-20.html"
+  },
+  {
+    "titulo": "Região Central do Estado recebe mais seis telecentros",
+    "link": "https://www.agenciaminas.mg.gov.br/noticia/regiao-central-do-estado-recebe-mais-seis-telecentros-49179",
+    "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+    "fonte": "Agência Minas",
+    "dominio": "agenciaminas.mg.gov.br",
+    "resumo": "BELO HORIZONTE (21/07/08) - Para qualificar e profissionalizar o cidadão, por meio da inclusão digital, o Governo de Minas inaugura, a partir desta terça-feira ...",
+    "categoria": "Políticas Públicas",
+    "cor": "amarelo",
+    "data": "2026-12-20T00:30:08.000Z",
+    "edicao": 139,
+    "arquivo": "2026-12-20.html"
+  },
+  {
     "titulo": "Programa de inclusão digital registra 4.867 formações em Mato Grosso DO Sul",
     "link": "https://jornalmetropolitan.com.br/tecnologia-inclusao-digital-mato-grosso-do-sul/",
     "imagem": "https://jornalmetropolitan.com.br/wp-content/uploads/2026/12/programa-de-inclusao-digital-registra-4-867-formacoes-em-1797695647642.gif",
@@ -1922,31 +1948,5 @@
     "data": "2026-11-15",
     "edicao": 111,
     "arquivo": "2026-11-15.html"
-  },
-  {
-    "titulo": "Letramento digital precisa vir antes de uso da IA, diz Unesco",
-    "link": "https://horacampinas.com.br/letramento-digital-precisa-vir-antes-de-uso-da-ia-diz-unesco/",
-    "imagem": "",
-    "fonte": "Hora Campinas",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Educação Digital",
-    "cor": "ciano",
-    "data": "2026-11-15",
-    "edicao": 111,
-    "arquivo": "2026-11-15.html"
-  },
-  {
-    "titulo": "Quang Ninh reduz a exclusão digital e expande o desenvolvimento em áreas de minorias étnicas.",
-    "link": "https://www.vietnam.vn/pt/quang-ninh-thu-hep-khoang-cach-so-mo-rong-phat-trien-o-vung-dan-toc-thieu-so",
-    "imagem": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/13/1794538687867_ttxvn-da-nang-to-cong-nghe-so-cong-dong-canh-tay-noi-dai-cua-chinh-quyen-so-1-resize-jpg.webp",
-    "fonte": "Vietnam.vn",
-    "dominio": "",
-    "resumo": "",
-    "categoria": "Panorama",
-    "cor": "neutro",
-    "data": "2026-11-13",
-    "edicao": 110,
-    "arquivo": "2026-11-13.html"
   }
 ]

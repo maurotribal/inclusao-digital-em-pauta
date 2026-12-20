@@ -1,5 +1,38 @@
 [
   {
+    "numero": 139,
+    "data": "2026-12-20",
+    "dataExtenso": "20 de dezembro de 2026",
+    "arquivo": "2026-12-20.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Governo de Minas cria Observatório de Inclusão Digital",
+        "link": "https://www.agenciaminas.mg.gov.br/noticia/governo-de-minas-cria-observatorio-de-inclusao-digital-54999",
+        "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+        "fonte": "Agência Minas",
+        "dominio": "agenciaminas.mg.gov.br",
+        "resumo": "BELO HORIZONTE (05/11/09) - O Governo de Minas, por meio da Secretaria de Estado de Ciência, Tecnologia e Ensino Superior (Sectes), lança o Observatório de Incl...",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-20T02:40:54.000Z",
+        "dataTxt": "19/12/2026 · 23:40"
+      },
+      {
+        "titulo": "Região Central do Estado recebe mais seis telecentros",
+        "link": "https://www.agenciaminas.mg.gov.br/noticia/regiao-central-do-estado-recebe-mais-seis-telecentros-49179",
+        "imagem": "https://www.agenciaminas.mg.gov.br/api/files/branding_ogImage_1d7d029833828858.png",
+        "fonte": "Agência Minas",
+        "dominio": "agenciaminas.mg.gov.br",
+        "resumo": "BELO HORIZONTE (21/07/08) - Para qualificar e profissionalizar o cidadão, por meio da inclusão digital, o Governo de Minas inaugura, a partir desta terça-feira ...",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-20T00:30:08.000Z",
+        "dataTxt": "19/12/2026 · 21:30"
+      }
+    ]
+  },
+  {
     "numero": 138,
     "data": "2026-12-19",
     "dataExtenso": "19 de dezembro de 2026",
