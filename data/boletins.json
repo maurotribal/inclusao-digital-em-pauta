@@ -1,5 +1,62 @@
 [
   {
+    "numero": 141,
+    "data": "2026-12-23",
+    "dataExtenso": "23 de dezembro de 2026",
+    "arquivo": "2026-12-23.html",
+    "total": 4,
+    "destaques": [
+      {
+        "titulo": "Gislaine Lebrinha destina R$ 200 mil para ampliar programa de inclusão digital em Rio Crespo",
+        "link": "https://www.vilhenanoticias.com.br/destaques/gislaine-lebrinha-destina-r-200-mil-para-ampliar-programa-de-inclusao-digital-em-rio-crespo/",
+        "imagem": "https://www.vilhenanoticias.com.br/wp-content/uploads/2026/12/e1f1e4537fb2418592cb6919a99c5c1e-e1798033864560.jpeg",
+        "fonte": "VILHENA NOTÍCIAS -",
+        "dominio": "vilhenanoticias.com.br",
+        "resumo": "O município de Rio Crespo receberá um investimento de R$ 200 mil para fortalecer o acesso à tecnologia por meio do Programa Inclusão Digital, desenvolvido",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-23T13:51:37.000Z",
+        "dataTxt": "23/12/2026 · 10:51"
+      },
+      {
+        "titulo": "FGTAS inaugura agência reformada com espaço de inclusão digital na Zona Norte de Porto Alegre",
+        "link": "https://www.correiodopovo.com.br/not%C3%ADcias/cidades/fgtas-inaugura-agencia-reformada-com-espaco-de-inclusao-digital-na-zona-norte-de-porto-alegre-1.1775088",
+        "imagem": "https://www.correiodopovo.com.br/image/contentid/policy:1.1775076:1797974042/SZ3A9886aa%20(2).JPG?a=191%3A100&q=0.6&w=1200&$p$a$q$w=94844d8",
+        "fonte": "Correio do Povo",
+        "dominio": "correiodopovo.com.br",
+        "resumo": "Sede reformada passa a ter acesso direto pela avenida Baltazar de Oliveira Garcia, com sala de inform&aacute;tica e espa&ccedil;o para capacita&ccedil;&atilde;o de trabalhadores",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-22T23:04:54.000Z",
+        "dataTxt": "22/12/2026 · 20:04"
+      },
+      {
+        "titulo": "Parceria entre IFRR e Instituto IA transforma lixo eletrônico em inclusão digital e oportunidades de form...",
+        "link": "https://roraimaemtempo.com.br/tecnologia/parceria-entre-ifrr-e-instituto-ia-transforma-lixo-eletronico-em-inclusao-digital-e-oportunidades-de-formacao/",
+        "imagem": "",
+        "fonte": "Roraima em Tempo",
+        "dominio": "roraimaemtempo.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-21T21:27:00.000Z",
+        "dataTxt": "21/12/2026 · 18:27"
+      },
+      {
+        "titulo": "Os \"programas de alfabetização digital para as massas\" devem gerar mudanças reais.",
+        "link": "https://www.vietnam.vn/pt/binh-dan-hoc-vu-so-phai-tao-chuyen-bien-thuc-chat",
+        "imagem": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/23/1798031193537_co-ngoc-1.jpeg",
+        "fonte": "Vietnam.vn",
+        "dominio": "vietnam.vn",
+        "resumo": "Em entrevista a um repórter do jornal People's Representatives, à margem da Conferência Nacional sobre a Expansão do Modelo de Alfabetização Digital, em 23 de dezembro, o deputado da Assembleia…",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-23T13:05:01.000Z",
+        "dataTxt": "23/12/2026 · 10:05"
+      }
+    ]
+  },
+  {
     "numero": 140,
     "data": "2026-12-21",
     "dataExtenso": "21 de dezembro de 2026",
