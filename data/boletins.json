@@ -1,5 +1,38 @@
 [
   {
+    "numero": 142,
+    "data": "2026-12-24",
+    "dataExtenso": "24 de dezembro de 2026",
+    "arquivo": "2026-12-24.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Articulação do MCom no Congresso garante quase R$ 90 milhões em emendas para inclusão digital entre 2023 e 2026",
+        "link": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/articulacao-do-mcom-no-congresso-garante-quase-r-90-milhoes-em-emendas-para-inclusao-digital-entre-2023-e-2026",
+        "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/articulacao-do-mcom-no-congresso-garante-quase-r-90-milhoes-em-emendas-para-inclusao-digital-entre-2023-e-2026/@@images/image-800-ed0125f220d9ddd60907c81c2d6b164b.png",
+        "fonte": "Governo Federal",
+        "dominio": "gov.br",
+        "resumo": "No mesmo período (2023–2026), atendimento ao cidadão na Ouvidoria registra queda de 54% nas reclamações e vê elogios quintuplicarem",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-24T07:05:00.000Z",
+        "dataTxt": "24/12/2026 · 04:05"
+      },
+      {
+        "titulo": "Conferência Estadual de Direitos Humanos da OAB/RS abordou os desafios da inclusão digital para as populações vulneráveis",
+        "link": "https://www2.oabrs.org.br/noticia/conferencia-estadual-de-direitos-humanos-da-oab-rs-abordou-os-desafios-da-inclusao-digital-para-as-populacoes-vulneraveis/67156",
+        "imagem": "",
+        "fonte": "OAB/RS",
+        "dominio": "www2.oabrs.org.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-23T19:24:00.000Z",
+        "dataTxt": "23/12/2026 · 16:24"
+      }
+    ]
+  },
+  {
     "numero": 141,
     "data": "2026-12-23",
     "dataExtenso": "23 de dezembro de 2026",
