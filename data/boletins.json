@@ -1,5 +1,38 @@
 [
   {
+    "numero": 143,
+    "data": "2026-12-25",
+    "dataExtenso": "25 de dezembro de 2026",
+    "arquivo": "2026-12-25.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Estudantes do IFMS são premiados por documentar a exclusão digital",
+        "link": "https://www.douradosnews.com.br/dourados/2026/12/25/estudantes-do-ifms-sao-premiados-por-documentar-a-exclusao-digital.html",
+        "imagem": "https://cdn1.douradosnews.com.br/Folder/2026/12/daeeac67-01f5-4f7d-8f8b-cf25af50ae71/conversions/ifms-large.webp",
+        "fonte": "Dourados News",
+        "dominio": "douradosnews.com.br",
+        "resumo": "Estudantes do Campus Dourados do IFMS (Instituto Federal de Mato Grosso do Sul) estão entre os vencedores do 'Prêmio Criativos 2026: A Internet é Nossa!', promovido pelo Instituto Alana e pelo...",
+        "categoria": "Acesso e Conectividade",
+        "cor": "verde",
+        "dataPub": "2026-12-25T13:10:00.000Z",
+        "dataTxt": "25/12/2026 · 10:10"
+      },
+      {
+        "titulo": "Projeto propõe política permanente de cidadania digital em Alagoas",
+        "link": "https://www.tribunadoagreste.com.br/geral/2026/12/24/1052606-projeto-propoe-politica-permanente-de-cidadania-digital-em-alagoas",
+        "imagem": "https://img.dhost.cloud/D0aNH6wA5fTOlIzsn9DUGBRFFgQ=/1200x630/smart/https://tdan.nyc3.digitaloceanspaces.com/images/1f6bb/bd82ea71eba0d928e538f47e7f91b0b1198.jpg",
+        "fonte": "Tribuna do Agreste",
+        "dominio": "tribunadoagreste.com.br",
+        "resumo": "Enviado à Assembleia Legislativa, texto prevê educação midiática, inclusão digital, proteção de grupos vulneráveis e apoio ao jornalismo local.",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-24T19:37:00.000Z",
+        "dataTxt": "24/12/2026 · 16:37"
+      }
+    ]
+  },
+  {
     "numero": 142,
     "data": "2026-12-24",
     "dataExtenso": "24 de dezembro de 2026",
