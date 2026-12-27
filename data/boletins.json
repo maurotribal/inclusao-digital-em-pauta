@@ -1,5 +1,38 @@
 [
   {
+    "numero": 144,
+    "data": "2026-12-27",
+    "dataExtenso": "27 de dezembro de 2026",
+    "arquivo": "2026-12-27.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Governo de Alagoas propõe lei de cidadania digital contra a desinformação",
+        "link": "https://nn1.com.br/2026/12/25/governo-de-alagoas-propoe-lei-de-cidadania-digital-contra-a-desinformacao",
+        "imagem": "https://nn1.com.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Njc0NDc4LCJwdXIiOiJibG9iX2lkIn19--f73b2c818913d4df90f29473021f4eeba22a8b7a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbMTIwMCwxMjAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODAsImJhY2tncm91bmQiOlsyNTUsMjU1LDI1NV19fSwicHVyIjoidmFyaWF0aW9uIn19--cf12275196f465ac2a78caadc2f86645b6683a39/2100.jpg",
+        "fonte": "Portal NN1",
+        "dominio": "nn1.com.br",
+        "resumo": "Projeto enviado à Assembleia prevê educação midiática, inclusão digital, proteção de crianças e idosos e apoio ao jornalismo local",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-26T00:00:00.000Z",
+        "dataTxt": "25/12/2026 · 21:00"
+      },
+      {
+        "titulo": "Letramento em IA: a nova fronteira da inclusão digital",
+        "link": "https://www.meupositivo.com.br/doseujeito/dicas/letramento-em-ia-nova-fronteira-inclusao-digital/",
+        "imagem": "",
+        "fonte": "site da Positivo",
+        "dominio": "meupositivo.com.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-27T10:30:51.000Z",
+        "dataTxt": "27/12/2026 · 07:30"
+      }
+    ]
+  },
+  {
     "numero": 143,
     "data": "2026-12-25",
     "dataExtenso": "25 de dezembro de 2026",

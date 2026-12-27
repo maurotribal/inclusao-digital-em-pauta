@@ -1,5 +1,31 @@
 [
   {
+    "titulo": "Letramento em IA: a nova fronteira da inclusão digital",
+    "link": "https://www.meupositivo.com.br/doseujeito/dicas/letramento-em-ia-nova-fronteira-inclusao-digital/",
+    "imagem": "",
+    "fonte": "site da Positivo",
+    "dominio": "meupositivo.com.br",
+    "resumo": "",
+    "categoria": "Educação Digital",
+    "cor": "ciano",
+    "data": "2026-12-27T10:30:51.000Z",
+    "edicao": 144,
+    "arquivo": "2026-12-27.html"
+  },
+  {
+    "titulo": "Governo de Alagoas propõe lei de cidadania digital contra a desinformação",
+    "link": "https://nn1.com.br/2026/12/25/governo-de-alagoas-propoe-lei-de-cidadania-digital-contra-a-desinformacao",
+    "imagem": "https://nn1.com.br/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Njc0NDc4LCJwdXIiOiJibG9iX2lkIn19--f73b2c818913d4df90f29473021f4eeba22a8b7a/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGVnIiwicmVzaXplX3RvX2xpbWl0IjpbMTIwMCwxMjAwXSwic2F2ZXIiOnsicXVhbGl0eSI6ODAsImJhY2tncm91bmQiOlsyNTUsMjU1LDI1NV19fSwicHVyIjoidmFyaWF0aW9uIn19--cf12275196f465ac2a78caadc2f86645b6683a39/2100.jpg",
+    "fonte": "Portal NN1",
+    "dominio": "nn1.com.br",
+    "resumo": "Projeto enviado à Assembleia prevê educação midiática, inclusão digital, proteção de crianças e idosos e apoio ao jornalismo local",
+    "categoria": "Políticas Públicas",
+    "cor": "amarelo",
+    "data": "2026-12-26T00:00:00.000Z",
+    "edicao": 144,
+    "arquivo": "2026-12-27.html"
+  },
+  {
     "titulo": "Estudantes do IFMS são premiados por documentar a exclusão digital",
     "link": "https://www.douradosnews.com.br/dourados/2026/12/25/estudantes-do-ifms-sao-premiados-por-documentar-a-exclusao-digital.html",
     "imagem": "https://cdn1.douradosnews.com.br/Folder/2026/12/daeeac67-01f5-4f7d-8f8b-cf25af50ae71/conversions/ifms-large.webp",
@@ -1920,32 +1946,6 @@
     "categoria": "Políticas Públicas",
     "cor": "amarelo",
     "data": "2026-11-18T19:37:05.000Z",
-    "edicao": 114,
-    "arquivo": "2026-11-18.html"
-  },
-  {
-    "titulo": "Daniel Córdoba propõe inclusão digital em São Caetano",
-    "link": "https://www.abcdoabc.com.br/daniel-cordoba-propoe-inclusao-digital/",
-    "imagem": "https://cdn-imgs.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/11/daniel-cordoba-2.webp",
-    "fonte": "Portal ABC do ABC",
-    "dominio": "abcdoabc.com.br",
-    "resumo": "",
-    "categoria": "Panorama",
-    "cor": "neutro",
-    "data": "2026-11-18T17:22:20.000Z",
-    "edicao": 114,
-    "arquivo": "2026-11-18.html"
-  },
-  {
-    "titulo": "Projeto de inclusão digital vai abranger mais de 700 crianças em DV",
-    "link": "https://jornaldebeltrao.com.br/geral/dois-vizinhos/projeto-de-inclusao-digital-vai-abranger-mais-de-700-criancas-em-dv/",
-    "imagem": "https://cdn.jornaldebeltrao.com.br/wp-content/uploads/2026/11/computadores.webp",
-    "fonte": "Jornal de Beltrão",
-    "dominio": "jornaldebeltrao.com.br",
-    "resumo": "Dois Vizinhos recebe 60 computadores da Itaipu Binacional para fortalecer projetos de inclusão digital, robótica e qualificação de jovens da Sudotec.",
-    "categoria": "Panorama",
-    "cor": "neutro",
-    "data": "2026-11-18T17:15:00.000Z",
     "edicao": 114,
     "arquivo": "2026-11-18.html"
   }
