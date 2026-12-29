@@ -1,5 +1,62 @@
 [
   {
+    "numero": 145,
+    "data": "2026-12-29",
+    "dataExtenso": "29 de dezembro de 2026",
+    "arquivo": "2026-12-29.html",
+    "total": 5,
+    "destaques": [
+      {
+        "titulo": "Brasil alcança 80% das escolas públicas com conectividade adequada",
+        "link": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada",
+        "imagem": "https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada/@@download/image/Escolas Conectadas.jpeg",
+        "fonte": "Agência Gov",
+        "dominio": "agenciagov.ebc.com.br",
+        "resumo": "Avanço representa mais um marco da Estratégia Nacional de Escolas Conectadas, com expansão do acesso à internet de qualidade e redução das desigualdades digitais na educação pública brasileira",
+        "categoria": "Acesso e Conectividade",
+        "cor": "verde",
+        "dataPub": "2026-12-29T12:02:00.000Z",
+        "dataTxt": "29/12/2026 · 09:02"
+      },
+      {
+        "titulo": "Idosos participam de cursos de inclusão digital em Mato Grosso do Sul",
+        "link": "https://g1.globo.com/ms/mato-grosso-do-sul/ms2/video/idosos-participam-de-cursos-de-inclusao-digital-em-mato-grosso-do-sul-15368676.ghtml",
+        "imagem": "https://s01.video.glbimg.com/x720/15368676.jpg",
+        "fonte": "G1",
+        "dominio": "g1.globo.com",
+        "resumo": "Iniciativas têm como finalidade inserir o uso dessas ferramentas no dia a dia da terceira idade",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-28T23:11:36.000Z",
+        "dataTxt": "28/12/2026 · 20:11"
+      },
+      {
+        "titulo": "Quando tudo vira aplicativo: o custo da exclusão digital de idosos",
+        "link": "https://medicinasa.com.br/exclusao-digital-idosos/",
+        "imagem": "https://medicinasa.com.br/wp-content/uploads/2026/12/Jessica-Ramalho.jpg",
+        "fonte": "Medicina S/A",
+        "dominio": "medicinasa.com.br",
+        "resumo": "Por Jéssica Ramalho O envelhecimento da população brasileira está transformando a dinâmica social e econômica do país e colocando em evidência um setor que tende a ganhar cada vez mais relevância: a…",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-29T08:02:23.000Z",
+        "dataTxt": "29/12/2026 · 05:02"
+      },
+      {
+        "titulo": "Arquivo de inclusão digital",
+        "link": "https://nabocadanoite.com.br/tag/inclusao-digital/",
+        "imagem": "",
+        "fonte": "Portal Na Boca da Noite",
+        "dominio": "nabocadanoite.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-29T04:01:41.000Z",
+        "dataTxt": "29/12/2026 · 01:01"
+      }
+    ]
+  },
+  {
     "numero": 144,
     "data": "2026-12-27",
     "dataExtenso": "27 de dezembro de 2026",
