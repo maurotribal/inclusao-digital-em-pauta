@@ -1,5 +1,62 @@
 [
   {
+    "numero": 146,
+    "data": "2026-12-30",
+    "dataExtenso": "30 de dezembro de 2026",
+    "arquivo": "2026-12-30.html",
+    "total": 7,
+    "destaques": [
+      {
+        "titulo": "Secretaria de Telecomunicações amplia conectividade, mobiliza investimentos e fortalece infraestrutura de telecomunicações no Brasil",
+        "link": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/secretaria-de-telecomunicacoes-amplia-conectividade-mobiliza-investimentos-e-fortalece-infraestrutura-de-telecomunicacoes-no-brasil",
+        "imagem": "https://www.gov.br/mcom/pt-br/noticias/2026/dezembro/secretaria-de-telecomunicacoes-amplia-conectividade-mobiliza-investimentos-e-fortalece-infraestrutura-de-telecomunicacoes-no-brasil/@@images/image-800-e777393bf3763687fe2b34c244f30c45.jpeg",
+        "fonte": "Governo Federal",
+        "dominio": "gov.br",
+        "resumo": "Ao longo dos últimos quatro anos, políticas públicas e iniciativas do Ministério das Comunicações expandiram o acesso à internet, impulsionaram a inclusão digital e prepararam o país para os desafios…",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2026-12-29T09:04:00.000Z",
+        "dataTxt": "29/12/2026 · 06:04"
+      },
+      {
+        "titulo": "Fundat encerra duas turmas de letramento digital e capacita cerca de 30 alunos em Aracaju",
+        "link": "https://www.aracaju.se.gov.br/noticias/121240/fundat-encerra-duas-turmas-de-letramento-digital-e-capacita-cerca-de-30-alunos-em-aracaju",
+        "imagem": "",
+        "fonte": "Prefeitura de Aracaju",
+        "dominio": "aracaju.se.gov.br",
+        "resumo": "",
+        "categoria": "Educação Digital",
+        "cor": "ciano",
+        "dataPub": "2026-12-30T14:33:24.000Z",
+        "dataTxt": "30/12/2026 · 11:33"
+      },
+      {
+        "titulo": "Gestão administrativa do MCom fortalece inclusão digital e viabiliza contratação de R$ 3,7 bilhões para o GESAC",
+        "link": "https://minutomt.com.br/geral/gestao-administrativa-do-mcom-fortalece-inclusao-digital-e-viabiliza-contratacao-de-r-37-bilhoes-para-o-gesac/",
+        "imagem": "",
+        "fonte": "MINUTO MT",
+        "dominio": "minutomt.com.br",
+        "resumo": "",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-30T22:32:02.000Z",
+        "dataTxt": "30/12/2026 · 19:32"
+      },
+      {
+        "titulo": "Nos últimos 4 anos, Brasil amplia conectividade, moderniza a comunicação e leva internet a milhões de pessoas",
+        "link": "https://plantaonews.com.br/nos-ultimos-4-anos-brasil-amplia-conectividade-moderniza-a-comunicacao-e-leva-internet-a-milhoes-de-pessoas/",
+        "imagem": "",
+        "fonte": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "resumo": "",
+        "categoria": "Acesso e Conectividade",
+        "cor": "verde",
+        "dataPub": "2026-12-30T16:01:00.000Z",
+        "dataTxt": "30/12/2026 · 13:01"
+      }
+    ]
+  },
+  {
     "numero": 145,
     "data": "2026-12-29",
     "dataExtenso": "29 de dezembro de 2026",
