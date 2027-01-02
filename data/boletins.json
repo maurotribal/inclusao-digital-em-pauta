@@ -1,5 +1,38 @@
 [
   {
+    "numero": 147,
+    "data": "2027-01-02",
+    "dataExtenso": "2 de janeiro de 2027",
+    "arquivo": "2027-01-02.html",
+    "total": 2,
+    "destaques": [
+      {
+        "titulo": "Projeto do IFRR recupera computadores e promove inclusão digital em Roraima",
+        "link": "https://g1.globo.com/rr/roraima/videos-jornal-de-roraima-2-edicao/video/projeto-do-ifrr-recupera-computadores-e-promove-inclusao-digital-em-roraima-15376076.ghtml",
+        "imagem": "https://s01.video.glbimg.com/x720/15376076.jpg",
+        "fonte": "G1",
+        "dominio": "g1.globo.com",
+        "resumo": "Parceria com o Instituto IA já garantiu a doação de 43 equipamentos recondicionados para quatro unidades de ensino e a destinação adequada de 2,6 toneladas de resíduos eletrônicos.",
+        "categoria": "Panorama",
+        "cor": "neutro",
+        "dataPub": "2026-12-31T23:15:07.000Z",
+        "dataTxt": "31/12/2026 · 20:15"
+      },
+      {
+        "titulo": "Maceió amplia inclusão digital e fortalece pequenos negócios",
+        "link": "https://www.tribunadosertao.com.br/geral/2027/01/02/1058115-maceio-amplia-inclusao-digital-e-fortalece-pequenos-negocios",
+        "imagem": "https://img.dhost.cloud/MFZEUK1MAkx6b_owgBoCT-38rwY=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/346b9/00071252ff4aba4e4a36d710d4731222b5f.png",
+        "fonte": "Tribuna do Sertão",
+        "dominio": "tribunadosertao.com.br",
+        "resumo": "Programas da Sedigi capacitaram milhares de pessoas, apoiaram 37 empreendimentos e avançaram na criação de um ambiente para testar soluções inovadoras",
+        "categoria": "Políticas Públicas",
+        "cor": "amarelo",
+        "dataPub": "2027-01-02T13:00:00.000Z",
+        "dataTxt": "02/01/2027 · 10:00"
+      }
+    ]
+  },
+  {
     "numero": 146,
     "data": "2026-12-30",
     "dataExtenso": "30 de dezembro de 2026",
